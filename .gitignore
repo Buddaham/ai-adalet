@@ -22,3 +22,12 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python / data pipeline
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+data/raw/*
+!data/raw/.gitkeep
